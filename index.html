@@ -1,0 +1,61 @@
+<!--  ----------------------------------------------------------------------  -->
+<!--  참고: 다음 <META>요소를 <HEAD> 페이지에 추가하십시오.  필요한 경우 매개 변수를 수정하여 HTML 페이지의 문자   -->
+<!--  집합을 지정하십시오.                                                             -->
+<!--  ----------------------------------------------------------------------  -->
+
+<META HTTP-EQUIV="Content-type" CONTENT="text/html; charset=UTF-8">
+
+<!--  ----------------------------------------------------------------------  -->
+<!--  참고: 다음 <FORM>요소를 페이지에 추가하십시오.                                           -->
+<!--  ----------------------------------------------------------------------  -->
+
+<form action="https://webto.salesforce.com/servlet/servlet.WebToLead?encoding=UTF-8&orgId=00D90000000fH5T" method="POST">
+
+<input type=hidden name="oid" value="00D90000000fH5T">
+<input type=hidden name="retURL" value="https://www.dentsplysirona.com/ko-kr">
+
+<!--  ----------------------------------------------------------------------  -->
+<!--  참고: 이러한 필드는 선택적 디버깅 요소입니다. 디버그 모드에서 테스트하려면 이러한 줄의 주석 처리를 제거하십시오.        -->
+<!--  <input type="hidden" name="debug" value=1>                              -->
+<!--  <input type="hidden" name="debugEmail"                                  -->
+<!--  value="jd.park@dentsplysirona.com">                                     -->
+<!--  ----------------------------------------------------------------------  -->
+
+<label for="last_name">성(姓)</label><input  id="last_name" maxlength="80" name="last_name" size="20" type="text" /><br>
+
+<label for="first_name">이름(성 없이)</label><input  id="first_name" maxlength="40" name="first_name" size="20" type="text" /><br>
+
+<label for="mobile">휴대폰</label><input  id="mobile" maxlength="40" name="mobile" size="20" type="text" /><br>
+
+<label for="email">이메일</label><input  id="email" maxlength="80" name="email" size="20" type="text" /><br>
+
+<label for="company">회사</label><input  id="company" maxlength="40" name="company" size="20" type="text" /><br>
+
+<label for="city">시</label><input  id="city" maxlength="40" name="city" size="20" type="text" /><br>
+
+<label for="country_code">국가</label><select  id="country_code" name="country_code"><option value="">--없음--</option><option value="KR">대한민국</option>
+</select><br>
+
+<label for="state_code">시/도</label><select  id="state_code" name="state_code"><option value="">--없음--</option><option value="99">Other</option>
+<option value="32">강원특별자치도</option>
+<option value="41">경기도</option>
+<option value="48">경상남도</option>
+<option value="47">경상북도</option>
+<option value="29">광주광역시</option>
+<option value="27">대구광역시</option>
+<option value="30">대전광역시</option>
+<option value="26">부산광역시</option>
+<option value="11">서울특별시</option>
+<option value="36">세종특별자치시</option>
+<option value="31">울산광역시</option>
+<option value="28">인천광역시</option>
+<option value="46">전라남도</option>
+<option value="45">전특별자치도</option>
+<option value="50">제주특별자치도</option>
+<option value="44">충청남도</option>
+<option value="43">충청북도</option>
+</select><br>
+
+<input type="submit" name="submit">
+
+</form>
